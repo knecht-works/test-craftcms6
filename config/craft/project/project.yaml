@@ -1,4 +1,4 @@
-dateModified: 1795289299
+dateModified: 1796926143
 elementSources:
   CraftCms\Cms\Entry\Elements\Entry:
     - disabled: true
@@ -59,7 +59,7 @@ meta:
 system:
   edition: pro
   name: 'Knecht Works'
-  schemaVersion: 6.0.0.42
+  schemaVersion: 6.0.0.50
   timeZone: America/Los_Angeles
 users:
   allowPublicRegistration: false
