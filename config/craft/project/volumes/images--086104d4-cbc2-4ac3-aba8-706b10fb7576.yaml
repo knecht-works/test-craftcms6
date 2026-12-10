@@ -1,6 +1,7 @@
 altTranslationKeyFormat: null
 altTranslationMethod: none
 assetTransformer: null
+disk: assets
 fieldLayouts:
   61901fd3-e169-4772-9241-fe3451ba2020:
     cardThumbAlignment: end
@@ -39,7 +40,6 @@ fieldLayouts:
         uid: dedfe53e-33df-4be8-9e6b-211ce7708d01
         userCondition: null
     thumbFieldKey: null
-fs: assets
 handle: images
 hasUrls: true
 name: Images
